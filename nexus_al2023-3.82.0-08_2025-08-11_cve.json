@@ -1,0 +1,103 @@
+[
+  {
+    "ghsa_id": "GHSA-2cqf-6xv9-f22w",
+    "cve_id": ["BIT-elasticsearch-2023-31418", "CVE-2023-31418"],
+    "summary": "Elasticsearch vulnerable to Uncontrolled Resource Consumption"
+  },
+  {
+    "ghsa_id": "GHSA-2hjr-vmf3-xwvp",
+    "cve_id": ["BIT-elasticsearch-2023-49921", "CVE-2023-49921"],
+    "summary": "Elasticsearch Insertion of Sensitive Information into Log File"
+  },
+  {
+    "ghsa_id": "GHSA-3393-hvrj-w7v3",
+    "cve_id": ["BIT-elasticsearch-2021-22144", "CVE-2021-22144"],
+    "summary": "Denial of Service in Elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-4q2v-9p7v-3v22",
+    "cve_id": ["CVE-2025-22227"],
+    "summary": "Reactor Netty HTTP is vulnerable to credential leaks during chained redirects"
+  },
+  {
+    "ghsa_id": "GHSA-4wp7-92pw-q264",
+    "cve_id": ["CVE-2025-22233"],
+    "summary": "Spring Framework DataBinder Case Sensitive Match Exception"
+  },
+  {
+    "ghsa_id": "GHSA-5v8f-xx9m-wj44",
+    "cve_id": ["BIT-elasticsearch-2024-23444", "CVE-2024-23444"],
+    "summary": "Elasticsearch stores private key on disk unencrypted"
+  },
+  {
+    "ghsa_id": "GHSA-62ww-4p3p-7fhj",
+    "cve_id": ["BIT-elasticsearch-2021-22135", "CVE-2021-22135"],
+    "summary": "API information disclosure flaw in Elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-78wr-2p64-hpwj",
+    "cve_id": ["CVE-2024-47554"],
+    "summary": "Apache Commons IO: Possible denial of service attack on untrusted input to XmlStreamReader"
+  },
+  {
+    "ghsa_id": "GHSA-c77j-p484-h84m",
+    "cve_id": ["BIT-elasticsearch-2020-7019", "CVE-2020-7019"],
+    "summary": "Improper privilege management in elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-cqgv-256r-m9r8",
+    "cve_id": ["BIT-elasticsearch-2020-7021", "CVE-2020-7021"],
+    "summary": "Insertion of Sensitive Information into Log File in Elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-fj32-6v7m-57pg",
+    "cve_id": ["CVE-2019-7611"],
+    "summary": "Improper Access Control in Elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-g9fw-9x87-rmrj",
+    "cve_id": ["BIT-elasticsearch-2020-7020", "CVE-2020-7020"],
+    "summary": "Privilege Context Switching Error in Elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-hr65-qq6p-87r4",
+    "cve_id": ["BIT-elasticsearch-2021-22137", "CVE-2021-22137"],
+    "summary": "Exposure of Sensitive Information to an Unauthorized Actor in Elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-j288-q9x7-2f5v",
+    "cve_id": ["CVE-2025-48924"],
+    "summary": "Apache Commons Lang is vulnerable to Uncontrolled Recursion when processing long inputs"
+  },
+  {
+    "ghsa_id": "GHSA-jgx4-7v3v-vwfm",
+    "cve_id": ["BIT-elasticsearch-2024-43709", "CVE-2024-43709"],
+    "summary": "Elasticsearch allocation of resources without limits or throttling leads to crash"
+  },
+  {
+    "ghsa_id": "GHSA-jqm6-m3j3-8gg9",
+    "cve_id": ["CVE-2019-7614"],
+    "summary": "Concurrent Execution using Shared Resource with Improper Synchronization in Elasticsearch"
+  },
+  {
+    "ghsa_id": "GHSA-mjpc-qx7h-r8c9",
+    "cve_id": ["CVE-2018-3824"],
+    "summary": "Elasticsearch subject to cross site scripting"
+  },
+  {
+    "ghsa_id": "GHSA-rc42-6c7j-7h5r",
+    "cve_id": ["CVE-2025-22235"],
+    "summary": "Spring Boot EndpointRequest.to() creates wrong matcher if actuator endpoint is not exposed"
+  },
+  {
+    "ghsa_id": "GHSA-wxr5-93ph-8wr9",
+    "cve_id": ["CVE-2025-48734"],
+    "summary": "Apache Commons Improper Access Control vulnerability"
+  },
+  {
+    "ghsa_id": "GHSA-xgfv-xpx8-qhcr",
+    "cve_id": ["CVE-2024-8698"],
+    "summary": "Improper Verification of SAML Responses Leading to Privilege Escalation in Keycloak"
+  }
+]
+
